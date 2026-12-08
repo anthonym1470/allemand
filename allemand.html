@@ -1705,8 +1705,7 @@ function rateFlash(r){
     const i=card.tradIdx!==undefined?card.tradIdx:tradList.findIndex(t=>t.it===card.it);
     if(i!==-1){tradList[i].known=(r>=2);saveTradData();}
   }
-  if(r===0){const c=flashDeck.splice(flashIdx,1)[0];flashDeck.splice(Math.min(flashIdx+3,flashDeck.length),0,c);}
-  else flashIdx++;
+  flashIdx++;
   showFlashCard();haptic();
 }
 
